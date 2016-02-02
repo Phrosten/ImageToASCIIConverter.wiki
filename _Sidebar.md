@@ -1,2 +1,3 @@
-[Path Input](https://github.com/Phrosten/ImageToASCIIConverter/wiki/Path-input) >br
+[Path Input](https://github.com/Phrosten/ImageToASCIIConverter/wiki/Path-input)
+
 [Invert Greyscale]()
