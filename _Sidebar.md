@@ -4,6 +4,6 @@
 
 [Compress Information]()
 
-[Default Character Set / Default Settings]()
+[Default Character Set]()
 
-[Custom  Character Set / Default Settings]()
+[Custom  Character Set]()
