@@ -1,1 +1,1 @@
-[Path Input](google.com)
+[Path Input](https://github.com/Phrosten/ImageToASCIIConverter/wiki/Path-input)
