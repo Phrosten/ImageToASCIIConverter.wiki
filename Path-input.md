@@ -1,5 +1,5 @@
 The program needs two paths as an input to work properly. You can enter paths relative to the working directory of the executable as well as any absolute path. Although the program is protected against wrong directory input you should pay attention because the program will not check the validity of your path immediately. 
 
-The first path you will be asked to enter is the location of the image you want to convert. The program should accept any image that is in a ".png", ".bmp" or ".jpg" format. 
+The first path you will be asked to enter is the location of the image you want to convert. The program should accept any image that is in a ".png", ".bmp" or ".jpg" format. Other formats could  work too.
 
-The 
+The second path you will have to enter immediately after the first one is the path of the resulting file. While it is recommended to use a ".txt" extension after your filename you can use the one of your choice (the program will still output it in a ".txt" format though).
