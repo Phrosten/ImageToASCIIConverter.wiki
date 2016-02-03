@@ -1,1 +1,1 @@
-Lorem Ipsum.
+After you have confirmed that you want to use a custom character set, you will be asked to enter your desired chars from the darkest to the brightest without any other characters (e.g. space) in between.
