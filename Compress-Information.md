@@ -1,1 +1,3 @@
-Lorem Ipsum.
+If you choose to answer the question whether you would like to compress the image or not with "y" you will have to enter 2 parameters that will define how much the width/height of the original image will be compressed. Please note that you can only use integers greater or equal to 1 to get a successful processing and output.
+
+The original image will be compressed to a size matching the product of the reziproke value you entered. This new image will then be processed.
